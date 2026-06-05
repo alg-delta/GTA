@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="img/logo.jpg" />
+    <title>Rockstar Games NOT OFFICIAL</title>
+  </head>
+  <body>
+    <div class="app">
+      <!-- Модальне вікно - початок -->
+      <div class="modal-wrapper">
+        <div class="modal">
+          <div class="modal-header">
+            <button class="close-modal">X</button>
+          </div>
+
+          <form class="modal-form">
+            <input
+              name="userword"
+              type="text"
+              placeholder="Де хочете купити? Steam чи Epic Games"
+              class="modal-input"
+              required
+            />
+            <button type="submit" class="modal-btn">Відкрити</button>
+          </form>
+        </div>
+      </div>
+      <!-- Модальне вікно - кінець -->
+
+      <!-- Секція1.Хедер - початок -->
+      <header class="header" id="home">
+        <div class="fixed-menu">
+          <div class="logo">
+            <img src="img/logo.jpg" width="50" class="logo" />
+            <h2 class="logo-text">
+              Rockstar Games<span class="highlight"> Presents</span>
+            </h2>
+          </div>
+
+          <ul class="menu">
+            <li class="menu-li">
+              <a href="#home" class="menu-btn">Головна</a>
+            </li>
+            <li class="menu-li">
+              <a href="#locations" class="menu-btn">Картинки з гри</a>
+            </li>
+            <li class="menu-li">
+              <a href="#tours" class="menu-btn">Інші частини Гта</a>
+            </li>
+            <li class="menu-li">
+              <a href="#testem" class="menu-btn">Цікава інформація</a>
+            </li>
+          </ul>
+        </div>
+
+        <section class="banner">
+          <h1 class="banner-header">
+            <span class="highlight"></span>
+          </h1>
+          <h2 class="banner-subheader"></h2>
+          <p class="banner-description"></p>
+
+          <button class="open-modal" type="button">Купити гру</button>
+        </section>
+      </header>
+      <!-- Секція1.Хедер - кінець -->
+
+      <!-- Секція2.Напрямки - початок -->
+      <section class="tabs-section" id="locations">
+        <h3 class="title">Тут гарно!</h3>
+
+        <div class="tabs">
+          <div class="tab tabs-active" data-target="centre">Лос Сантос</div>
+          <div class="tab" data-target="east">Палето бей</div>
+          <div class="tab" data-target="west">Веспуччі</div>
+          <div class="tab" data-target="south">Сенді Шорс</div>
+        </div>
+
+        <div class="tabs-images">
+          <!-- картинки до 1-го табу Лос Сантос -->
+          <div class="card" data-id="centre">
+            <img src="img/tabs/LosSantosFull.jpg" class="tab-img" />
+          </div>
+
+          <div class="card" data-id="centre">
+            <img src="img/tabs/LosSantosSky.jpg" class="tab-img" />
+          </div>
+
+          <div class="card" data-id="centre">
+            <img src="img/tabs/LosSantos.jpg" class="tab-img" />
+          </div>
+
+          <div class="card" data-id="centre">
+            <img src="img/tabs/LosSantosCool.jpg" class="tab-img" />
+          </div>
+
+          <!-- картинки до 2-го табу Палето Бей -->
+          <div class="card" data-id="east">
+            <img src="img/tabs/PalletoBeiMini.jpg" class="tab-img" />
+          </div>
+
+          <div class="card" data-id="east">
+            <img src="img/tabs/PalletoBeiSky.jpg" class="tab-img" />
+          </div>
+
+          <div class="card" data-id="east">
+            <img src="img/tabs/PalletoBeiSherif.jpg" class="tab-img" />
+          </div>
+
+          <!-- картинки до 3-го табу Веспучі -->
+          <div class="card" data-id="west">
+            <img src="img/tabs/Vecpucci.webp" class="tab-img" />
+          </div>
+
+          <div class="card" data-id="west">
+            <img src="img/tabs/VecpucciBeach.jpg" class="tab-img" />
+          </div>
+
+          <div class="card" data-id="west">
+            <img src="img/tabs/VecpucciBeach2.jpg" class="tab-img" />
+          </div>
+
+          <div class="card" data-id="west">
+            <img src="img/tabs/VespucciBullvar.webp" class="tab-img" />
+          </div>
+
+          <!-- картинки до 4-го табу Сенді-Шорс -->
+          <div class="card" data-id="south">
+            <img src="img/tabs/SandyShores.webp" class="tab-img" />
+          </div>
+
+          <div class="card" data-id="south">
+            <img src="img/tabs/SandyShoresAlive.webp" class="tab-img" />
+          </div>
+
+          <div class="card" data-id="south">
+            <img src="img/tabs/SandyShoresMedicalCenter.webp" class="tab-img" />
+          </div>
+
+          <div class="card" data-id="south">
+            <img src="img/tabs/SandyShoresAero.webp" class="tab-img" />
+          </div>
+        </div>
+      </section>
+      <!-- Секція2.Напрямки- кінець -->
+
+      <!-- Секція3.Замовити тур - початок -->
+      <section class="anons-section">
+        <h3 class="anons-header highlight">
+          У GTA є багато частин одна з яких шоста і вона розробляється вже 13
+          років и вийде вона вже цією осінью
+        </h3>
+
+        <p class="anons-description">Оcь всі частини GTA</p>
+      </section>
+      <!-- Секція3.Замовити тур - кінець -->
+
+      <!-- Секція4.Наші тури - початок -->
+      <section class="news-section" id="tours">
+        <h3 class="title">Всі частини GTA</h3>
+
+        <div class="news-cards">
+          <div class="media">
+            <a
+              href="https://uk.wikipedia.org/wiki/Grand_Theft_Auto_(%D0%B2%D1%96%D0%B4%D0%B5%D0%BE%D0%B3%D1%80%D0%B0)"
+              ><img src="img/tours/gta1.webp" class="news-img"
+            /></a>
+
+            <p class="date">
+              <span class="day">???</span>
+              <span class="money">грн</span>
+            </p>
+
+            <div class="news-name-wrapper">
+              <h5 class="news-name">Grand Theft Auto Advance</h5>
+            </div>
+          </div>
+
+          <div class="media">
+            <a href="https://uk.wikipedia.org/wiki/Grand_Theft_Auto_2"
+              ><img src="img/tours/gta2.jpg" class="news-img"
+            /></a>
+
+            <p class="date">
+              <span class="day">???</span>
+              <span class="mounth">грн</span>
+            </p>
+
+            <div class="news-name-wrapper">
+              <h5 class="news-name">Grand Theft Auto 2</h5>
+            </div>
+          </div>
+
+          <div class="media">
+            <a
+              href="https://store.steampowered.com/app/1546970/Grand_Theft_Auto_III__The_Definitive_Edition/?l=ukrainian&CzpQ6nE98=H2bFlU41DAGI"
+              ><img src="img/tours/gta3.webp" class="news-img"
+            /></a>
+
+            <p class="date">
+              <span class="day">259/1599 </span>
+              <span class="mounth">грн</span>
+            </p>
+
+            <div class="news-name-wrapper">
+              <h5 class="news-name">Grand Theft Auto III</h5>
+            </div>
+          </div>
+
+          <div class="media">
+            <a
+              href="https://store.steampowered.com/app/1546990/Grand_Theft_Auto_Vice_City__The_Definitive_Edition/?l=ukrainian&curator_clanid=44760646"
+              ><img src="img/tours/gtaViceCity.webp" class="news-img"
+            /></a>
+
+            <p class="date">
+              <span class="day">259/1599</span>
+              <span class="mounth">грн</span>
+            </p>
+
+            <div class="news-name-wrapper">
+              <h5 class="news-name">Grand Theft Auto: Vice City</h5>
+            </div>
+          </div>
+
+          <div class="media">
+            <a
+              href="https://store.steampowered.com/app/1547000/Grand_Theft_Auto_San_Andreas__The_Definitive_Edition/?l=ukrainian"
+              ><img src="img/tours/GTASanAndreas.jpg" class="news-img"
+            /></a>
+
+            <p class="date">
+              <span class="day">259/1599</span>
+              <span class="mounth">грн</span>
+            </p>
+
+            <div class="news-name-wrapper">
+              <h5 class="news-name">Grand Theft Auto: San Andreas</h5>
+            </div>
+          </div>
+
+          <div class="media">
+            <a
+              href="https://store.steampowered.com/app/12210/Grand_Theft_Auto_IV_The_Complete_Edition/?l=ukrainian"
+              ><img src="img/tours/gta4.jpg" class="news-img"
+            /></a>
+
+            <p class="date">
+              <span class="day">429</span>
+              <span class="mounth">грн</span>
+            </p>
+
+            <div class="news-name-wrapper">
+              <h5 class="news-name">Grand Theft Auto IV</h5>
+            </div>
+          </div>
+
+          <div class="media">
+            <a
+              href="https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/?l=ukrainian"
+              ><img src="img/tours/gta5.jpg" class="news-img"
+            /></a>
+
+            <p class="date">
+              <span class="day">1349</span>
+              <span class="mounth">грн</span>
+            </p>
+
+            <div class="news-name-wrapper">
+              <h5 class="news-name">Grand Theft Auto V</h5>
+            </div>
+          </div>
+
+          <div class="media">
+            <a href="https://www.rockstargames.com/VI"
+              ><img src="img/tours/gta6.jpg" class="news-img"
+            /></a>
+
+            <p class="date">
+              <span class="day">3500???</span>
+              <span class="mounth">грн</span>
+            </p>
+
+            <div class="news-name-wrapper">
+              <h5 class="news-name">Grand Theft Auto VI</h5>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Секція4.Наші тури - кінець -->
+
+      <!-- Секція5.Слайдер - початок -->
+      <section class="slider-section" id="testem">
+        <h3 class="title">Цікаві факти про GTA</h3>
+        <h2 class="fakttxt fakttxt1">GTA V</h2>
+        <h2 class="fakttxt fakttxt2">GTA IV</h2>
+        <h2 class="fakttxt fakttxt3">GTA San Andreas</h2>
+        <h2 class="fakttxt fakttxt4">GTA Vice City</h2>
+        <h2 class="fakttxt fakttxt5">GTA III</h2>
+
+        <div class="slider-block">
+          <div class="slides">
+            <div class="slide img1">
+              <ul class="list">
+                <li>
+                  <div class="list-header">Факт 1</div>
+                  <div class="list-text">
+                    Три головні герої: Це перша гра в серії, де сюжет
+                    розгортається навколо трьох різних персонажів, між якими
+                    можна вільно перемикатися.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 2</div>
+                  <div class="list-text">
+                    Прототип Лос-Сантоса: Місто Лос-Сантос та округ Блейн
+                    повністю скопійовані з реального міста Лос-Анджелес та
+                    Південної Каліфорнії.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 3</div>
+                  <div class="list-text">
+                    Додаток iFruit: Rockstar випустила справжній мобільний
+                    додаток, який дозволяв дресирувати пса Чопа та тюнінгувати
+                    автомобілі прямо зі смартфона.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 4</div>
+                  <div class="list-text">
+                    Неймовірні продажі: Гра розійшлася накладом понад 200
+                    мільйонів копій, ставши другою найбільш продаваною грою в
+                    історії після Minecraft.
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="slide img2">
+              <ul class="list">
+                <li>
+                  <div class="list-header">Факт 1</div>
+                  <div class="list-text">
+                    Рушій Euphoria: Фізика тіл не анімована заздалегідь —
+                    перехожі реалістично тримають рівновагу, чіпляються за стіни
+                    та падають від поштовхів.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 2</div>
+                  <div class="list-text">
+                    Реакція копів: Якщо вночі посліпити поліцейського дальнім
+                    світлом фар, він закриє обличчя рукою і почне кричати на
+                    Ніко.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 3</div>
+                  <div class="list-text">
+                    Живе місто: Звуки та фрази перехожих Rockstar записували на
+                    реальних вулицях Нью-Йорка, щоб передати справжні акценти й
+                    атмосферу.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 4</div>
+                  <div class="list-text">
+                    Сайти-дзеркала: Віртуальний інтернет у грі має понад 100
+                    робочих сайтів із новинами, які змінюються залежно від твоїх
+                    дій у місіях.
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="slide img3">
+              <ul class="list">
+                <li>
+                  <div class="list-header">Факт 1</div>
+                  <div class="list-text">
+                    Вплив на вагу: Якщо Сі-Джей багато їсть і не ходить до
+                    спортзалу, він гладшає — це змінює його зовнішній вигляд,
+                    репліки перехожих і заважає швидко бігати.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 2</div>
+                  <div class="list-text">
+                    Території банд: Гра має унікальну механіку захоплення
+                    районів. Повертаючи під свій контроль Лос-Сантос, можна
+                    зустріти на вулицях більше союзників із Grove Street.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 3</div>
+                  <div class="list-text">
+                    Масштаб карти: На момент виходу у 2004 році карта San
+                    Andreas була рекордною для серії — вона об'єднала три
+                    величезні міста (Лос-Сантос, Сан-Фієрро, Лас-Вентурас) та
+                    сільську місцевість між ними.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 4</div>
+                  <div class="list-text">
+                    Секретне сузір'я: Якщо вночі подивитися на небо через
+                    снайперську гвинтівку, можна побачити сузір'я у формі
+                    великої літери R — пасхалку-логотип компанії Rockstar Games.
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="slide img4">
+              <ul class="list">
+                <li>
+                  <div class="list-header">Факт 1</div>
+                  <div class="list-text">
+                    Перший голос для героя: Вайс-Сіті стала першою грою серії,
+                    де головний герой (Томмі Версетті) заговорив повноцінно.
+                    Його озвучив відомий голлівудський актор Рей Ліотта.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 2</div>
+                  <div class="list-text">
+                    Сонцезахисні окуляри: Якщо грати від першої особи в машині
+                    або просто придивитися, можна помітити, що сонячні відблиски
+                    на екрані змінюють колір залежно від того, чи носить Томмі
+                    певний костюм (наприклад, сонячні окуляри змінюють відтінок
+                    усього екрана).
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 3</div>
+                  <div class="list-text">
+                    Руйнування магазинів: У Vice City з'явилася унікальна
+                    механіка пограбування. Томмі може зайти в купу різних
+                    крамниць по всьому місту (від ювелірних до аптек), наставити
+                    зброю на продавця, забрати гроші, а потім розтрощити вітрини
+                    — скло розліталося на дрібні друзки, що для 2002 року було
+                    дуже крутою фізикою деталей.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 4</div>
+                  <div class="list-text">
+                    Зміна місяця: Якщо вночі вистрілити зі снайперської
+                    гвинтівки по місяцю, він буде збільшуватися або зменшуватися
+                    в розмірах з кожним влучанням. Ця кумедна фішка перейшла
+                    сюди з GTA III.
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="slide img5">
+              <ul class="list">
+                <li>
+                  <div class="list-header">Факт 1</div>
+                  <div class="list-text">
+                    Німий головний герой: Клод не вимовляє жодного слова за всю
+                    гру. Розробники зробили це навмисно, щоб гравцеві було легше
+                    уявити себе на місці персонажа.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 2</div>
+                  <div class="list-text">
+                    Зміна кольору місяця: Як і в наступних частинах, якщо
+                    вистрілити в нічне небо по місяцю зі снайперської гвинтівки,
+                    він змінюватиме свій розмір із кожним влучанням.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 3</div>
+                  <div class="list-text">
+                    Секретне послання: У грі є прихована локація, куди можна
+                    дістатися лише за допомогою хитрощів. Там на стіні висить
+                    напис: «Зізнайся, ти не мав сюди потрапити» ("You wasn't
+                    supposed to be able to get here you know").
+                  </div>
+                </li>
+                <li>
+                  <div class="list-header">факт 4</div>
+                  <div class="list-text">
+                    Перший 3D-прорив: Гра стала першою в серії, яка повністю
+                    перейшла у тривимірний простір, назавжди змінивши жанр ігор
+                    з відкритим світом.
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="dots">
+            <div class="dot active"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+
+          <div class="nextBtn"></div>
+          <div class="backBtn"></div>
+        </div>
+      </section>
+      <!-- Секція5.Слайдер - кінець -->
+
+      <!-- <section class="my-section"> -->
+      <!-- <h3 class="title">Мій розділ</h3> -->
+
+      <!-- </section> -->
+
+      <footer class="footer-section">
+        <p class="footer-text">
+          &copy; Copyright 2026
+          <span class="highlight">Rockstar Games NOT OFFICIAL</span>All Rights
+          doesn't Reserved
+        </p>
+      </footer>
+    </div>
+    <script src="scripts/jquery3.5.1.js"></script>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>
